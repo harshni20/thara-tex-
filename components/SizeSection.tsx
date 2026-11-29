@@ -36,8 +36,8 @@ export default function SizeSection({ selectedSizes, onToggleSize }: SizeSection
               THE RIGHT FIT FOR EVERYDAY.
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#4A3B31] dark:text-cream/70">
-              Select your preferred sizes below to include them in your wholesale availability
-              enquiry.
+              Each 30-piece wholesale bundle comes in a single size only (sizes are not mixed in
+              one bundle). Select your preferred bundle size(s) below for your enquiry.
             </p>
           </motion.div>
 
@@ -78,8 +78,8 @@ export default function SizeSection({ selectedSizes, onToggleSize }: SizeSection
             </button>
 
             <p className="max-w-lg text-center text-xs leading-relaxed text-[#5D4C41] dark:text-cream/55">
-              Size selection is for enquiry purposes only. Availability across colours may vary by
-              batch, and final size assortment is confirmed directly by THARA TEX.
+              Size selection is for enquiry purposes only. One 30-piece bundle contains only one
+              single size (no mixed sizes per bundle), subject to available stock.
             </p>
           </div>
         </div>

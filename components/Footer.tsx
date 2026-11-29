@@ -1,6 +1,7 @@
 'use client';
 
 import { buildWhatsappEnquiryUrl, tharaProduct } from '@/data/products';
+import BrandWordmark from './BrandWordmark';
 
 export default function Footer() {
   const whatsappUrl = buildWhatsappEnquiryUrl();
@@ -21,9 +22,7 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {/* Column 1: Brand */}
           <div>
-            <p className="font-display text-xl font-extrabold tracking-[0.22em] text-[#17120E] dark:text-white">
-              THARA TEX
-            </p>
+            <BrandWordmark size="md" />
             <p className="mt-3 text-sm leading-relaxed text-[#4A3B31] dark:text-cream/65">
               Premium 200 GSM 100% Pure Cotton T-Shirts.
             </p>

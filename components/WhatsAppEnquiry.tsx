@@ -55,7 +55,7 @@ export default function WhatsAppEnquiry({
           <div className="mt-10 rounded-2xl border border-black/10 bg-white/80 p-6 dark:border-white/10 dark:bg-luxury-black/75">
             <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#17120E] dark:text-cream/80">
-                Optional: Select Preferred Sizes
+                Optional: Select Preferred Bundle Size(s) — 1 Size Per Bundle
               </span>
               {selectedSizes.length > 0 && (
                 <button
@@ -119,8 +119,9 @@ export default function WhatsAppEnquiry({
           </div>
 
           <p className="mt-6 text-center text-[11px] text-[#5D4C41] dark:text-white/50">
-            Wholesale supply only (minimum 1 bundle = 30 pieces). Opening WhatsApp initiates a
-            direct enquiry; final stock and pricing are confirmed by THARA TEX.
+            Wholesale supply only (minimum 1 bundle = 30 pieces, single size per bundle—not mixed).
+            Opening WhatsApp initiates a direct enquiry; final stock and pricing are confirmed by
+            THARA TEX.
           </p>
         </motion.div>
       </div>

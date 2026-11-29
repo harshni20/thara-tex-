@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { Menu, Moon, Sun, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useTheme } from './ThemeProvider';
+import BrandWordmark from './BrandWordmark';
 
 const navLinks = [
   { label: 'Home', href: '#home' },
@@ -71,10 +72,8 @@ export default function Navbar() {
             </svg>
           </span>
           <div className="flex flex-col leading-none">
-            <span className="font-display text-base font-extrabold tracking-[0.22em] text-[#17120E] dark:text-white sm:text-lg">
-              THARA TEX
-            </span>
-            <span className="text-[9px] font-medium uppercase tracking-[0.28em] text-thara-orange dark:text-gold/80">
+            <BrandWordmark size="sm" />
+            <span className="mt-0.5 text-[9px] font-medium uppercase tracking-[0.28em] text-thara-orange dark:text-gold/80">
               Pure Cotton
             </span>
           </div>

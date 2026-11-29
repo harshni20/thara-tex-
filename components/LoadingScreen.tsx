@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import BrandWordmark from './BrandWordmark';
 
 export default function LoadingScreen() {
   const [visible, setVisible] = useState(true);
@@ -51,10 +52,8 @@ export default function LoadingScreen() {
             transition={{ duration: 0.4 }}
             className="relative z-10 flex flex-col items-center gap-6"
           >
-            <div className="flex flex-col items-center gap-1.5 text-center">
-              <span className="font-display text-2xl font-extrabold tracking-[0.3em] text-white sm:text-3xl">
-                THARA TEX
-              </span>
+            <div className="flex flex-col items-center gap-2 text-center">
+              <BrandWordmark size="lg" />
               <span className="text-[10px] font-medium uppercase tracking-[0.4em] text-gold/80">
                 200 GSM • 100% Pure Cotton
               </span>

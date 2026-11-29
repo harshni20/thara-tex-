@@ -135,6 +135,7 @@ export const tharaProduct: Product = {
       { label: 'Fabric Weight', value: '200 GSM' },
       { label: 'Product', value: 'Premium Cotton T-Shirt' },
       { label: 'Sizes', value: 'M, L, XL, 2XL, 3XL' },
+      { label: 'Bundle Sizing', value: 'Single Size Per Bundle (No Mixed Sizes)' },
       { label: 'Supply Type', value: 'Wholesale Only' },
       { label: 'Bundle Quantity', value: '30 Pieces' },
       { label: 'Colour Selection', value: '5 Assorted Colours' },
@@ -142,17 +143,17 @@ export const tharaProduct: Product = {
   },
   wholesaleSection: {
     headline: 'WHOLESALE MADE SIMPLE.',
-    subheading: 'ONE BUNDLE. 30 PIECES. FIVE ASSORTED COLOURS.',
+    subheading: 'ONE BUNDLE. 30 PIECES. ONE SIZE. FIVE COLOURS.',
     description:
-      'THARA TEX supplies T-shirts exclusively in full wholesale bundles. Each bundle contains 30 pieces across five assorted colours, making it suitable for retailers and bulk distributors.',
+      'THARA TEX supplies T-shirts exclusively in full wholesale bundles. Each 30-piece bundle is packed in a single size across five assorted colours—sizes are not mixed within a bundle.',
     rules: [
       'Minimum order: 1 full bundle',
       'Each bundle: 30 pieces',
+      'One single size per bundle (sizes are not mixed in a bundle)',
       'Five assorted colours per bundle',
       'Individual T-shirt sales are not available',
       'Orders below 30 pieces are not accepted',
       'Wholesale pricing is shared through direct enquiry',
-      'Size assortment is subject to available stock',
     ],
   },
   contactDetails: {
@@ -197,9 +198,9 @@ export function buildWhatsappEnquiryUrl(selectedSizes: TShirtSize[] = []): strin
     'Hello THARA TEX, I am interested in your wholesale T-shirts.',
     '',
     'Product: 200 GSM 100% Pure Cotton',
-    'Bundle Quantity: 30 Pieces',
+    'Bundle Quantity: 30 Pieces (Single Size Per Bundle)',
     'Colours: 5 Assorted Colours',
-    `Preferred Sizes: ${selectedSizes.join(', ')}`,
+    `Preferred Bundle Size(s): ${selectedSizes.join(', ')}`,
     '',
     'Please share the latest catalogue, available colour combinations, size availability, wholesale price, and delivery details.',
   ].join('\n');

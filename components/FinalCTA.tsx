@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { ArrowUpRight, MessageCircle } from 'lucide-react';
 import { buildWhatsappEnquiryUrl } from '@/data/products';
+import BrandWordmark from './BrandWordmark';
 
 export default function FinalCTA() {
   const whatsappUrl = buildWhatsappEnquiryUrl();
@@ -36,9 +37,9 @@ export default function FinalCTA() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="mx-auto max-w-4xl text-center"
         >
-          <p className="mb-4 text-xs font-semibold uppercase tracking-[0.38em] text-gold">
-            THARA TEX
-          </p>
+          <div className="mb-5 flex justify-center">
+            <BrandWordmark size="md" />
+          </div>
           <h2 className="font-display text-4xl font-black uppercase leading-[0.94] tracking-tight text-white sm:text-6xl lg:text-7xl">
             COMFORT IS THE NEW LUXURY.
           </h2>
