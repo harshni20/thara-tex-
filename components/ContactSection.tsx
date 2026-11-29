@@ -45,10 +45,10 @@ export default function ContactSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.55 }}
-            className="group flex flex-col justify-between rounded-2xl border border-black/10 bg-[#F2ECE1] p-7 transition-all duration-300 hover:border-thara-orange/60 dark:border-white/10 dark:bg-charcoal/80"
+            className="group flex flex-col justify-between rounded-none border border-black/10 bg-[#F2ECE1] p-7 transition-all duration-300 hover:border-thara-orange/60 dark:border-white/10 dark:bg-charcoal/80"
           >
             <div className="flex items-center justify-between">
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-thara-orange/40 bg-thara-orange/15 text-thara-orange dark:bg-dark-orange/25 dark:text-gold">
+              <span className="flex h-11 w-11 items-center justify-center rounded-none border border-thara-orange/40 bg-thara-orange/15 text-thara-orange dark:bg-dark-orange/25 dark:text-gold">
                 <Phone className="h-5 w-5" />
               </span>
               <ArrowUpRight className="h-4 w-4 text-[#4A3B31]/50 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-thara-orange dark:text-cream/40 dark:group-hover:text-gold" />
@@ -72,10 +72,10 @@ export default function ContactSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.55, delay: 0.08 }}
-            className="group flex flex-col justify-between rounded-2xl border border-black/10 bg-[#F2ECE1] p-7 transition-all duration-300 hover:border-thara-orange/60 dark:border-white/10 dark:bg-charcoal/80"
+            className="group flex flex-col justify-between rounded-none border border-black/10 bg-[#F2ECE1] p-7 transition-all duration-300 hover:border-thara-orange/60 dark:border-white/10 dark:bg-charcoal/80"
           >
             <div className="flex items-center justify-between">
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-thara-orange/40 bg-thara-orange/15 text-thara-orange dark:bg-dark-orange/25 dark:text-gold">
+              <span className="flex h-11 w-11 items-center justify-center rounded-none border border-thara-orange/40 bg-thara-orange/15 text-thara-orange dark:bg-dark-orange/25 dark:text-gold">
                 <MessageCircle className="h-5 w-5" />
               </span>
               <ArrowUpRight className="h-4 w-4 text-[#4A3B31]/50 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-thara-orange dark:text-cream/40 dark:group-hover:text-gold" />
@@ -96,10 +96,10 @@ export default function ContactSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.55, delay: 0.16 }}
-            className="flex flex-col justify-between rounded-2xl border border-black/10 bg-[#F2ECE1] p-7 dark:border-white/10 dark:bg-charcoal/80"
+            className="flex flex-col justify-between rounded-none border border-black/10 bg-[#F2ECE1] p-7 dark:border-white/10 dark:bg-charcoal/80"
           >
             <div className="flex items-center justify-between">
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-thara-orange/40 bg-thara-orange/15 text-thara-orange dark:bg-dark-orange/25 dark:text-gold">
+              <span className="flex h-11 w-11 items-center justify-center rounded-none border border-thara-orange/40 bg-thara-orange/15 text-thara-orange dark:bg-dark-orange/25 dark:text-gold">
                 <MapPin className="h-5 w-5" />
               </span>
               <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-thara-orange dark:text-gold">
@@ -117,7 +117,7 @@ export default function ContactSection() {
                     href={loc.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-between rounded-lg border border-black/10 bg-white/75 px-3.5 py-2 text-xs font-medium text-[#17120E] transition-colors hover:border-thara-orange dark:border-white/10 dark:bg-luxury-black/60 dark:text-cream/85 dark:hover:text-white"
+                    className="flex items-center justify-between rounded-none border border-black/10 bg-white/75 px-3.5 py-2 text-xs font-medium text-[#17120E] transition-colors hover:border-thara-orange dark:border-white/10 dark:bg-luxury-black/60 dark:text-cream/85 dark:hover:text-white"
                   >
                     <span>
                       {loc.city}

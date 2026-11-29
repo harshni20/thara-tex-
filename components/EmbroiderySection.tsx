@@ -50,7 +50,7 @@ export default function EmbroiderySection() {
           transition={{ duration: 0.9 }}
           className="lg:col-span-7"
         >
-          <div className="group relative overflow-hidden rounded-2xl border border-white/10 bg-luxury-black shadow-[0_25px_80px_-20px_rgba(169,67,25,0.45)]">
+          <div className="group relative overflow-hidden rounded-none border border-white/10 bg-luxury-black shadow-[0_25px_80px_-20px_rgba(169,67,25,0.45)]">
             <div className="aspect-[16/10] w-full overflow-hidden">
               <img
                 src="/images/thara/1.jpg"
@@ -60,7 +60,7 @@ export default function EmbroiderySection() {
               />
             </div>
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-luxury-black/60 via-transparent to-thara-orange/10" />
-            <div className="absolute bottom-5 left-5 rounded-full border border-white/15 bg-luxury-black/80 px-4 py-1.5 backdrop-blur-md">
+            <div className="absolute bottom-5 left-5 rounded-none border border-white/15 bg-luxury-black/80 px-4 py-1.5 backdrop-blur-md">
               <span className="text-[11px] font-medium uppercase tracking-[0.22em] text-cream">
                 Left-Chest Embroidery • Original Specification
               </span>

@@ -48,18 +48,18 @@ export default function WholesaleBundle() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.8 }}
-          className="mx-auto mt-14 max-w-5xl overflow-hidden rounded-3xl border border-thara-orange/35 bg-gradient-to-br from-[#F2ECE1] via-[#FAF7F2] to-thara-orange/10 p-7 shadow-xl dark:border-thara-orange/40 dark:from-charcoal dark:via-luxury-black dark:to-dark-orange/25 dark:shadow-[0_30px_90px_-25px_rgba(169,67,25,0.45)] sm:p-10 lg:p-12"
+          className="mx-auto mt-14 max-w-5xl overflow-hidden rounded-none border border-thara-orange/35 bg-gradient-to-br from-[#F2ECE1] via-[#FAF7F2] to-thara-orange/10 p-7 shadow-xl dark:border-thara-orange/40 dark:from-charcoal dark:via-luxury-black dark:to-dark-orange/25 dark:shadow-[0_30px_90px_-25px_rgba(169,67,25,0.45)] sm:p-10 lg:p-12"
         >
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             {/* Bundle Highlight Metrics */}
             <div className="space-y-6 lg:col-span-6">
-              <div className="inline-flex items-center gap-2.5 rounded-full border border-thara-orange/35 bg-thara-orange/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-thara-orange dark:border-gold/30 dark:bg-gold/10 dark:text-gold">
+              <div className="inline-flex items-center gap-2.5 rounded-none border border-thara-orange/35 bg-thara-orange/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-thara-orange dark:border-gold/30 dark:bg-gold/10 dark:text-gold">
                 <Boxes className="h-4 w-4" />
                 1 Wholesale Bundle = 30 Pieces
               </div>
 
               <div className="grid grid-cols-2 gap-4">
-                <div className="rounded-2xl border border-black/10 bg-white/70 p-5 dark:border-white/10 dark:bg-white/[0.03]">
+                <div className="rounded-none border border-black/10 bg-white/70 p-5 dark:border-white/10 dark:bg-white/[0.03]">
                   <p className="font-display text-3xl font-black text-[#17120E] dark:text-white sm:text-4xl">
                     30
                   </p>
@@ -67,7 +67,7 @@ export default function WholesaleBundle() {
                     Pieces Per Bundle
                   </p>
                 </div>
-                <div className="rounded-2xl border border-black/10 bg-white/70 p-5 dark:border-white/10 dark:bg-white/[0.03]">
+                <div className="rounded-none border border-black/10 bg-white/70 p-5 dark:border-white/10 dark:bg-white/[0.03]">
                   <p className="font-display text-3xl font-black text-thara-orange sm:text-4xl">
                     5
                   </p>
@@ -75,13 +75,13 @@ export default function WholesaleBundle() {
                     Assorted Colours
                   </p>
                 </div>
-                <div className="rounded-2xl border border-black/10 bg-white/70 p-5 dark:border-white/10 dark:bg-white/[0.03]">
+                <div className="rounded-none border border-black/10 bg-white/70 p-5 dark:border-white/10 dark:bg-white/[0.03]">
                   <p className="font-display text-xl font-bold text-[#17120E] dark:text-white">100% Pure</p>
                   <p className="mt-1 text-xs uppercase tracking-[0.18em] text-[#4A3B31] dark:text-cream/70">
                     Cotton
                   </p>
                 </div>
-                <div className="rounded-2xl border border-black/10 bg-white/70 p-5 dark:border-white/10 dark:bg-white/[0.03]">
+                <div className="rounded-none border border-black/10 bg-white/70 p-5 dark:border-white/10 dark:bg-white/[0.03]">
                   <p className="font-display text-xl font-bold text-[#17120E] dark:text-white">200 GSM</p>
                   <p className="mt-1 text-xs uppercase tracking-[0.18em] text-[#4A3B31] dark:text-cream/70">
                     Fabric Weight
@@ -103,7 +103,7 @@ export default function WholesaleBundle() {
             </div>
 
             {/* Purchasing Rules */}
-            <div className="rounded-2xl border border-black/10 bg-white/80 p-6 dark:border-white/10 dark:bg-luxury-black/75 sm:p-8 lg:col-span-6">
+            <div className="rounded-none border border-black/10 bg-white/80 p-6 dark:border-white/10 dark:bg-luxury-black/75 sm:p-8 lg:col-span-6">
               <div className="mb-5 flex items-center gap-2.5">
                 <ShieldAlert className="h-4 w-4 text-thara-orange dark:text-gold" />
                 <h3 className="font-display text-sm font-bold uppercase tracking-[0.22em] text-thara-orange dark:text-gold">

@@ -189,7 +189,7 @@ export default function ProductBottleScroll() {
             <img
               src={tharaProduct.heroImage}
               alt="THARA TEX 200 GSM 100% Pure Cotton T-Shirt"
-              className="max-h-[82vh] w-auto rounded-2xl object-contain shadow-2xl"
+              className="max-h-[82vh] w-auto rounded-none object-contain shadow-2xl"
             />
           </div>
         )}
@@ -200,6 +200,10 @@ export default function ProductBottleScroll() {
             360° Frame Buffer {Math.round((loadedCount / totalFrames) * 100)}%
           </div>
         )}
+
+        {/* Seamless Top & Bottom Gradient Bridges */}
+        <div className="pointer-events-none absolute inset-x-0 top-0 z-20 h-20 bg-gradient-to-b from-luxury-black/80 to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-20 bg-gradient-to-t from-luxury-black/80 to-transparent" />
 
         {/* Cinematic Scroll-Controlled Overlays */}
         <ProductTextOverlays scrollYProgress={scrollYProgress} />

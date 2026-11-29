@@ -4,6 +4,8 @@ import { useState } from 'react';
 import { TShirtSize } from '@/data/products';
 import LoadingScreen from '@/components/LoadingScreen';
 import SmoothScroll from '@/components/SmoothScroll';
+import KineticScrollProgress from '@/components/KineticScrollProgress';
+import KineticMarquee from '@/components/KineticMarquee';
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
 import ProductBottleScroll from '@/components/ProductBottleScroll';
@@ -36,13 +38,19 @@ export default function HomePage() {
   return (
     <SmoothScroll>
       <LoadingScreen />
+      <KineticScrollProgress />
       <Navbar />
       <main className="min-h-screen bg-[#FAF7F2] text-[#17120E] transition-colors duration-300 dark:bg-luxury-black dark:text-white">
-        <HeroSection />
+        <HeroSection
+          selectedSizes={selectedSizes}
+          onToggleSize={handleToggleSize}
+        />
+        <KineticMarquee />
         <ProductBottleScroll />
         <ProductShowcase />
         <FabricSection />
         <EmbroiderySection />
+        <KineticMarquee />
         <ProductDetails />
         <ColourCollection />
         <WholesaleBundle />

@@ -26,11 +26,17 @@ function OverlayItem({ section, index, scrollYProgress }: OverlayItemProps) {
     [20, 0, 0, -16]
   );
 
+  const scale = useTransform(
+    scrollYProgress,
+    [start, fadeInEnd, fadeOutStart, end],
+    [0.95, 1, 1, 0.96]
+  );
+
   const isRightAligned = index % 2 === 1;
 
   return (
     <motion.div
-      style={{ opacity, y }}
+      style={{ opacity, y, scale }}
       className={`pointer-events-none absolute inset-x-0 bottom-6 z-20 px-4 pt-24 sm:bottom-10 sm:px-6 md:inset-0 md:flex md:items-end md:pb-14 lg:pb-16 ${
         isRightAligned ? 'md:justify-end' : 'md:justify-start'
       }`}
@@ -40,14 +46,14 @@ function OverlayItem({ section, index, scrollYProgress }: OverlayItemProps) {
           isRightAligned ? 'justify-center md:justify-end md:text-right' : 'justify-center md:justify-start md:text-left'
         }`}
       >
-        <div className="w-full max-w-sm rounded-2xl border border-white/10 bg-luxury-black/75 p-4 text-center backdrop-blur-md sm:p-6 md:max-w-md md:text-inherit lg:bg-luxury-black/60">
+        <div className="w-full max-w-sm rounded-none border border-white/10 bg-luxury-black/75 p-4 text-center backdrop-blur-md sm:p-6 md:max-w-md md:text-inherit lg:bg-luxury-black/60">
           <p className="mb-1.5 text-[10px] font-semibold uppercase tracking-[0.35em] text-gold">
             0{index + 1} / THARA TEX
           </p>
-          <h2 className="font-display text-xl font-black uppercase leading-[0.98] tracking-tight text-white sm:text-3xl lg:text-4xl">
+          <h2 className="font-display text-xl font-extrabold uppercase leading-[0.98] tracking-tight text-white sm:text-3xl lg:text-4xl">
             {section.headline}
           </h2>
-          <p className="mt-2 text-xs leading-relaxed text-cream/85 sm:text-sm">
+          <p className="mt-2 font-serif text-base italic leading-relaxed text-cream/90 sm:text-lg">
             {section.subline}
           </p>
         </div>

@@ -28,7 +28,7 @@ export default function FabricSection() {
             transition={{ duration: 0.8 }}
             className="relative lg:col-span-5"
           >
-            <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-charcoal">
+            <div className="relative overflow-hidden rounded-none border border-white/10 bg-charcoal">
               <img
                 src="/images/thara/1.jpg"
                 alt="Close-up look at THARA TEX 200 GSM 100% pure cotton fabric texture"
@@ -79,9 +79,9 @@ export default function FabricSection() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.2 }}
                     transition={{ duration: 0.6, delay: idx * 0.08 }}
-                    className="group rounded-2xl border border-black/10 bg-[#F2ECE1]/70 p-6 transition-all duration-300 hover:border-thara-orange/50 hover:bg-[#F2ECE1] dark:border-white/10 dark:bg-charcoal/80 dark:hover:bg-charcoal"
+                    className="group rounded-none border border-black/10 bg-[#F2ECE1]/70 p-6 transition-all duration-300 hover:border-thara-orange/50 hover:bg-[#F2ECE1] dark:border-white/10 dark:bg-charcoal/80 dark:hover:bg-charcoal"
                   >
-                    <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl border border-thara-orange/40 bg-thara-orange/15 text-thara-orange transition-colors group-hover:bg-thara-orange group-hover:text-white dark:bg-dark-orange/30 dark:text-gold">
+                    <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-none border border-thara-orange/40 bg-thara-orange/15 text-thara-orange transition-colors group-hover:bg-thara-orange group-hover:text-white dark:bg-dark-orange/30 dark:text-gold">
                       <Icon className="h-5 w-5" />
                     </div>
                     <h3 className="font-display text-lg font-bold tracking-tight text-[#17120E] dark:text-white">

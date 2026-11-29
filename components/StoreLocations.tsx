@@ -31,14 +31,14 @@ export default function StoreLocations() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.65, delay: idx * 0.1 }}
-              className="group flex flex-col justify-between rounded-2xl border border-black/10 bg-[#FAF7F2] p-7 shadow-sm transition-all duration-300 hover:border-thara-orange/50 dark:border-white/10 dark:bg-luxury-black sm:p-9"
+              className="group flex flex-col justify-between rounded-none border border-black/10 bg-[#FAF7F2] p-7 shadow-sm transition-all duration-300 hover:border-thara-orange/50 dark:border-white/10 dark:bg-luxury-black sm:p-9"
             >
               <div>
                 <div className="mb-6 flex items-center justify-between">
-                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-thara-orange/40 bg-thara-orange/15 text-thara-orange transition-colors group-hover:bg-thara-orange group-hover:text-white dark:bg-dark-orange/25 dark:text-gold">
+                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-none border border-thara-orange/40 bg-thara-orange/15 text-thara-orange transition-colors group-hover:bg-thara-orange group-hover:text-white dark:bg-dark-orange/25 dark:text-gold">
                     <MapPin className="h-5 w-5" />
                   </span>
-                  <span className="rounded-full border border-black/10 bg-black/[0.04] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#4A3B31] dark:border-white/10 dark:bg-white/[0.04] dark:text-cream/80">
+                  <span className="rounded-none border border-black/10 bg-black/[0.04] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#4A3B31] dark:border-white/10 dark:bg-white/[0.04] dark:text-cream/80">
                     {loc.city}
                   </span>
                 </div>

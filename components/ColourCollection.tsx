@@ -67,7 +67,7 @@ export default function ColourCollection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.5, delay: idx * 0.07 }}
-              className="group flex flex-col justify-between rounded-2xl border border-black/10 bg-[#FAF7F2] p-5 shadow-sm transition-colors hover:border-thara-orange/50 dark:border-white/10 dark:bg-luxury-black"
+              className="group flex flex-col justify-between rounded-none border border-black/10 bg-[#FAF7F2] p-5 shadow-sm transition-colors hover:border-thara-orange/50 dark:border-white/10 dark:bg-luxury-black"
             >
               <div className="mb-4 flex items-center justify-between">
                 <span className="text-xs font-semibold uppercase tracking-[0.24em] text-thara-orange dark:text-gold">
@@ -76,7 +76,7 @@ export default function ColourCollection() {
                 <Palette className="h-4 w-4 text-[#4A3B31]/50 dark:text-cream/40" />
               </div>
 
-              <div className="relative mb-5 overflow-hidden rounded-xl border border-black/10 bg-white dark:border-white/10 dark:bg-charcoal">
+              <div className="relative mb-5 overflow-hidden rounded-none border border-black/10 bg-white dark:border-white/10 dark:bg-charcoal">
                 <img
                   src={slot.image}
                   alt={slot.alt}

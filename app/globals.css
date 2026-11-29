@@ -112,8 +112,41 @@
     box-shadow: 0 0 40px -8px rgba(169, 67, 25, 0.55), 0 0 80px -20px rgba(198, 155, 98, 0.25);
   }
 
+  .bg-pinterest-amber {
+    background: radial-gradient(
+      ellipse 80% 75% at 50% 42%,
+      #C04E1C 0%,
+      #8F3518 38%,
+      #4A1A0B 72%,
+      #0B0706 100%
+    );
+  }
+
+  .bg-pinterest-amber-light {
+    background: radial-gradient(
+      ellipse 85% 75% at 50% 42%,
+      #D96732 0%,
+      #B5491C 45%,
+      #7C2C12 82%,
+      #4D1A0A 100%
+    );
+  }
+
+  @keyframes kineticMarquee {
+    0% {
+      transform: translate3d(0%, 0, 0);
+    }
+    100% {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .animate-kinetic-marquee {
+    animation: kineticMarquee 28s linear infinite;
+  }
+
   .btn-luxury {
-    @apply relative inline-flex items-center justify-center gap-2.5 overflow-hidden rounded-full px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-luxury-black;
+    @apply relative inline-flex items-center justify-center gap-2.5 overflow-hidden rounded-none px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-luxury-black;
   }
 
   .btn-luxury-primary {

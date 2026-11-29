@@ -41,9 +41,11 @@ export default function ProductShowcase() {
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.32em] text-thara-orange dark:text-gold">
               Editorial Presentation
             </p>
-            <h2 className="font-display text-4xl font-black uppercase leading-[0.95] tracking-tight text-[#17120E] dark:text-white sm:text-5xl lg:text-6xl">
+            <h2 className="font-display text-4xl font-extrabold uppercase leading-[0.95] tracking-tight text-[#17120E] dark:text-white sm:text-5xl lg:text-6xl">
               A BETTER FEEL.
-              <span className="block text-thara-orange">EVERY DAY.</span>
+              <span className="mt-1 block font-serif text-5xl font-normal italic normal-case text-thara-orange sm:text-6xl lg:text-7xl">
+                Every single day.
+              </span>
             </h2>
           </div>
 
@@ -60,7 +62,7 @@ export default function ProductShowcase() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.8 }}
-            className="group relative overflow-hidden rounded-2xl border border-black/10 bg-[#FAF7F2] shadow-sm dark:border-white/10 dark:bg-luxury-black lg:col-span-7"
+            className="group relative overflow-hidden rounded-none border border-black/10 bg-[#FAF7F2] shadow-sm dark:border-white/10 dark:bg-luxury-black lg:col-span-7"
           >
             <div className="aspect-[16/10] w-full overflow-hidden">
               <img
@@ -89,7 +91,7 @@ export default function ProductShowcase() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.8, delay: 0.1 * (idx + 1) }}
-                className="group relative overflow-hidden rounded-2xl border border-black/10 bg-[#FAF7F2] shadow-sm dark:border-white/10 dark:bg-luxury-black"
+                className="group relative overflow-hidden rounded-none border border-black/10 bg-[#FAF7F2] shadow-sm dark:border-white/10 dark:bg-luxury-black"
               >
                 <div className="aspect-[16/9] w-full overflow-hidden">
                   <img

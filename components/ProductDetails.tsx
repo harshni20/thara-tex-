@@ -25,7 +25,7 @@ export default function ProductDetails() {
           </h2>
         </motion.div>
 
-        <div className="mx-auto max-w-4xl overflow-hidden rounded-2xl border border-black/10 bg-[#F2ECE1]/70 backdrop-blur-sm dark:border-white/10 dark:bg-charcoal/70">
+        <div className="mx-auto max-w-4xl overflow-hidden rounded-none border border-black/10 bg-[#F2ECE1]/70 backdrop-blur-sm dark:border-white/10 dark:bg-charcoal/70">
           <div className="divide-y divide-black/10 dark:divide-white/10">
             {tharaProduct.detailsSection.specs.map((spec, idx) => {
               const Icon = specIcons[idx] || Shirt;
@@ -39,7 +39,7 @@ export default function ProductDetails() {
                   className="flex flex-col justify-between gap-2 px-6 py-5 transition-colors hover:bg-black/[0.02] dark:hover:bg-white/[0.02] sm:flex-row sm:items-center sm:px-8"
                 >
                   <div className="flex items-center gap-3.5">
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-thara-orange/35 bg-thara-orange/15 text-thara-orange dark:bg-dark-orange/25 dark:text-gold">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-none border border-thara-orange/35 bg-thara-orange/15 text-thara-orange dark:bg-dark-orange/25 dark:text-gold">
                       <Icon className="h-4 w-4" />
                     </span>
                     <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#4A3B31] dark:text-cream/65">
