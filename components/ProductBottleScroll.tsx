@@ -2,8 +2,12 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { useScroll } from 'framer-motion';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { tharaProduct } from '@/data/products';
 import ProductTextOverlays from './ProductTextOverlays';
+
+gsap.registerPlugin(ScrollTrigger);
 
 export default function ProductBottleScroll() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -11,6 +15,7 @@ export default function ProductBottleScroll() {
   const imagesRef = useRef<(HTMLImageElement | null)[]>([]);
   const currentFrameRef = useRef<number>(0);
   const targetFrameRef = useRef<number>(0);
+  const lastDrawnFrameRef = useRef<number>(-1);
 
   const [hasSequenceError, setHasSequenceError] = useState(false);
   const [loadedCount, setLoadedCount] = useState(0);
@@ -38,6 +43,7 @@ export default function ProductBottleScroll() {
         if (!isMounted) return;
         loadedImages[i] = img;
         imagesRef.current[i] = img;
+        lastDrawnFrameRef.current = -1;
         successCount += 1;
         setLoadedCount(successCount);
       };
@@ -56,14 +62,26 @@ export default function ProductBottleScroll() {
     };
   }, [totalFrames]);
 
-  // Update target frame from scrollYProgress
+  // Scrub 360° frame sequence via GSAP ScrollTrigger
   useEffect(() => {
-    const unsubscribe = scrollYProgress.on('change', (latest) => {
-      const clamped = Math.max(0, Math.min(1, latest));
-      targetFrameRef.current = clamped * (totalFrames - 1);
-    });
-    return () => unsubscribe();
-  }, [scrollYProgress, totalFrames]);
+    const container = containerRef.current;
+    if (!container) return;
+
+    const ctx = gsap.context(() => {
+      ScrollTrigger.create({
+        trigger: container,
+        start: 'top top',
+        end: 'bottom bottom',
+        scrub: 0.6,
+        onUpdate: (self) => {
+          const clamped = Math.max(0, Math.min(1, self.progress));
+          targetFrameRef.current = clamped * (totalFrames - 1);
+        },
+      });
+    }, container);
+
+    return () => ctx.revert();
+  }, [totalFrames]);
 
   // Canvas resize + smooth rAF render loop
   useEffect(() => {
@@ -83,6 +101,7 @@ export default function ProductBottleScroll() {
       canvas.style.width = `${width}px`;
       canvas.style.height = `${height}px`;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      lastDrawnFrameRef.current = -1;
     };
 
     resizeCanvas();
@@ -147,7 +166,10 @@ export default function ProductBottleScroll() {
         0,
         Math.min(totalFrames - 1, Math.round(currentFrameRef.current))
       );
-      drawFrame(frameIdx);
+      if (frameIdx !== lastDrawnFrameRef.current) {
+        drawFrame(frameIdx);
+        lastDrawnFrameRef.current = frameIdx;
+      }
 
       rafId = requestAnimationFrame(render);
     };
